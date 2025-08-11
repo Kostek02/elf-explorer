@@ -1,0 +1,113 @@
+# Build directories
+/build/
+/out/
+/build-*/
+/CMakeFiles/
+/CMakeCache.txt
+/compile_commands.json
+/cmake_install.cmake
+/Makefile
+
+# Object files
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Libraries
+*.lib
+*.dll.a
+*.so.*
+*.dylib.*
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+*.tlog
+
+# Test artifacts
+/test_results/
+/coverage/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.orig
+
+# Package files
+*.tar.gz
+*.zip
+*.deb
+*.rpm
+
+# Documentation build
+/docs/build/
+/docs/_build/
+
+# Additional build artifacts
+*.gcno
+*.gcda
+*.gcov
+*.prof
+*.profraw
+
+# Clang/LLVM
+*.bc
+*.ll
+
+# Valgrind
+valgrind-out.txt
+
+# Sanitizer output
+*.asan
+*.ubsan
+*.tsan
+
+# Editor backup files
+*~
+.#*
+\#*#
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Windows
+*.lnk
+
+# Linux
+*~
+
+# Git
+.git/
+.gitignore~
+
+# Backup files
+*.backup
+*.old
+*.save 
