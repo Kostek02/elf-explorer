@@ -7,11 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Planned
-- Section header parsing
-- Program header parsing
-- String extraction
-- Enhanced JSON output
+### In Development (v0.2)
+- Section header parsing (`--sections`)
+- Program header parsing (`--segments`)
+- Enhanced string extraction (`--strings`)
+- Improved JSON output structure
+- Pretty table formatting
+- Better error handling and recovery
+
+### Planned (v0.3+)
+- Symbol table parsing (`--symbols`)
+- Hex dump functionality (`--dump`)
+- Pattern search (`--grep`)
+- Binary comparison (`--diff`)
 
 ## [0.1.0] - 2024-08-11
 

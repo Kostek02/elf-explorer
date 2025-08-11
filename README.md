@@ -6,11 +6,11 @@
 
 A modern C++20 command-line tool for parsing and exploring ELF binaries. Built with a focus on clean architecture, robust error handling, and educational value for reverse engineering and binary analysis.
 
-## 🚀 Current Status: v0.1 Foundation
+## 🚀 Current Status: v0.2 Development
 
-**ELF Explorer is currently in active development.** The project has a solid foundation with ELF header parsing, CLI framework, and comprehensive testing infrastructure. Future versions will add section parsing, symbol tables, and advanced analysis features.
+**ELF Explorer v0.1.0 is now released!** 🎉 The project has a solid foundation with ELF header parsing, CLI framework, and comprehensive testing infrastructure. We're now actively developing v0.2 with section parsing, symbol tables, and advanced analysis features.
 
-### ✅ What's Working Now (v0.1)
+### ✅ What's Working Now (v0.1.0 Released)
 
 - **ELF Header Analysis**: Parse and validate ELF magic, class, endianness, machine type
 - **Robust Error Handling**: Comprehensive validation with detailed error messages using `Expected<T>` pattern
@@ -20,16 +20,23 @@ A modern C++20 command-line tool for parsing and exploring ELF binaries. Built w
 - **Build System**: Modern CMake configuration with C++20 support
 - **Code Quality**: clang-format, proper project structure, and documentation
 
-### 🔄 Coming Soon
+### 🔄 v0.2 Development (In Progress)
+
+| Feature | Status | Priority |
+|---------|--------|----------|
+| Section Headers | 🚧 In Development | High |
+| Program Headers | 🚧 In Development | High |
+| String Extraction | 🚧 In Development | High |
+| Enhanced JSON Output | 🚧 In Development | Medium |
+| Pretty Tables | 🚧 In Development | Medium |
+
+### 🔮 Future Versions
 
 | Feature | Version | Status |
 |---------|---------|--------|
-| Section Headers | v0.2 | Planned |
-| Program Headers | v0.2 | Planned |
-| String Extraction | v0.2 | Planned |
 | Symbol Tables | v0.3 | Planned |
 | Hex Dumping | v0.3 | Planned |
-| JSON Output | v0.2 | Planned |
+| Pattern Search | v0.3 | Planned |
 | Binary Comparison | v0.4 | Planned |
 
 ## 🎯 Use Cases
